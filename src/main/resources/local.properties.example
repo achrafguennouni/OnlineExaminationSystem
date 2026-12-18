@@ -1,0 +1,4 @@
+# Copiez ce fichier en "local.properties" et adaptez vos paramètres MySQL.
+# Le fichier local.properties est ignoré par Git (voir .gitignore).
+db.user=root
+db.password=VOTRE_MOT_DE_PASSE

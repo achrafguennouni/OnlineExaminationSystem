@@ -1,0 +1,14 @@
+# Maven / Java
+target/
+*.class
+*.log
+# Configuration locale (mot de passe MySQL) : NE JAMAIS publier sur GitHub
+src/main/resources/local.properties
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
